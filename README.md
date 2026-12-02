@@ -34,11 +34,13 @@ Apache 2.0. See [LICENSE](./LICENSE).
 Part of the AlgoVoi **identity** category — [browse the identity category](https://github.com/chopmob-cloud?tab=repositories&q=topic%3Aidentity).
 
 - [`use-wallet-algovoi`](https://github.com/chopmob-cloud/use-wallet-algovoi): the wallet adapter for @txnlab/use-wallet v5
-- [`AlgoVoi`](https://github.com/chopmob-cloud/AlgoVoi): the Manifest V3 Web3 wallet extension, with x402, MPP, AP2 and A2A support built in
+- `AlgoVoi`: the Manifest V3 Web3 wallet extension, with x402, MPP, AP2 and A2A support built in
 - [`algovoi-platform`](https://github.com/chopmob-cloud/algovoi-platform): the payment rails and verifiable compliance estate
 - [`algovoi-delegation-ref`](https://github.com/chopmob-cloud/algovoi-delegation-ref): Open, content-addressed delegation references for AlgoVoi Keystone
 - [`algovoi-jcs-conformance-vectors`](https://github.com/chopmob-cloud/algovoi-jcs-conformance-vectors): Conformance vector sets for JCS RFC 8785 canonicalisation across x402, AP2, A2A, MPP receipt anchor sets
 - [`algovoi-journey-ref`](https://github.com/chopmob-cloud/algovoi-journey-ref): Open, content-addressed journey references for AlgoVoi Keystone
 - [`algovoi-key-credential-binding`](https://github.com/chopmob-cloud/algovoi-key-credential-binding): RFC 9421 key-to-credential binding: reference verifier and conformance vectors (Python + TypeScript)
 - [`algovoi-keystone-alias`](https://github.com/chopmob-cloud/algovoi-keystone-alias): Keystone L2 alias layering over the RFC 8785 JCS substrate: resolve @aliases to concrete refs, then canonicalize
+
+_Private repos, not publicly linkable: `AlgoVoi`._
 <!-- related:end -->
